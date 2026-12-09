@@ -96,7 +96,7 @@
 <script>
 const COLS = [
   {name:"Archives", why:"Open & unpack game files", io:"RPF9 → browse & extract",
-   tools:["PercyStar","Percy6Stars","SixNG","6stars","rpf9-explorer","6to5m","gta6-explorer","OpenVI","openrage","OpenRAGE","OpenSix","forge9","leonida-forge","Chomp","ViceViewerVI","RageForge","zeozeozeo/rpf9","RPFPackLib","vicerpf"]},
+   tools:["PercyStar","Percy6Stars","SixNG","6stars","rpf9-explorer","6to5m","gta6-explorer","OpenVI","openrage","OpenRAGE","OpenSix","forge9","leonida-forge","Chomp","ViceViewerVI","zeozeozeo/rpf9","RPFPackLib","vicerpf"]},
   {name:"Textures", why:"Convert console images", io:"TTPF / BCPack → PNG, DDS",
    tools:["ttpf-viewer","bcpack-rs","bcpack-gpu-hlsl","bcpack-gpu-sdk","bcpack-decoder","SixNG","rpf9-explorer","openrage","OpenRAGE","Chomp","Percy6Stars","6to5m","vicerpf"]},
   {name:"Audio", why:"Extract radio & sound", io:"ADAT / AWC → WAV, Ogg",
@@ -106,12 +106,12 @@ const COLS = [
   {name:"3D & Maps", why:"Export models to Blender", io:"Meshes → glTF, OBJ",
    tools:["SixNG","PercyStar","Percy6Stars","rpf9-explorer","6stars","6to5m","OpenVI","openrage","OpenRAGE","Chomp","vicerpf","leonida-unfolded","rage9-re"]},
   {name:"Shaders", why:"Translate GPU graphics", io:"RDNA2 → DXIL / SPIR-V",
-   tools:["larp","Darner","deVIant","xbox-emulator","OpenEra","XSXEmu","Xenora","openrage","AnyPS5","rdna2-dis","rdna2-conformance"]},
-  {name:"Play on PC & Mac", why:"Run the console .exe natively", io:"Xbox/PS5 → PC runtime · 25–47 fps (early)",
-   tools:["larp","larp-amd","Darner","VIctory-xmem","SlaktarnVI","VIctory-xmem-Nvidia","ReVIctory","ReVictory-RDNA3","VIctory-SandBar","longroad","MiniXS","Port Gellhorn","VIctory-Turing","VIctory-LITE","victory-low-end","deVIant","victory-rx580","VIctory-Arc","MacBox GDK","BareMetalVI","shitisix","VIvid","Mandy-MacOS","xcl-mac","XSXEmu","Xenora","mandy","XSEmu","xbox-emulator","XValkyrie","TuxBox","Scarlight","OpenEra","ProjectReCity","Xbgtasix","nativ64","AnyPS5"]},
+   tools:["larp","Darner","AME","deVIant","xbox-emulator","OpenEra","XSXEmu","Xenora","openrage","AnyPS5","rdna2-dis","rdna2-conformance"]},
+  {name:"Play on PC & Mac", why:"Run the console .exe natively", io:"Xbox/PS5 → PC/Mac/Android · 25–47 fps",
+   tools:["larp","larp-amd","Darner","jaxe","VIctory-xmem","SlaktarnVI","ReVIctory","ReVictory-RDNA3","VIctory-SandBar","longroad","MiniXS","Port Gellhorn","VIctory-Turing","VIctory-LITE","victory-low-end","deVIant","victory-rx580","cnf-larp-arc-b580","VIctory-Arc","MacBox GDK","MacBox (srt54558)","BareMetalVI","shitisix","VIvid","Mandy-MacOS","xcl-mac","XSXEmu","Xenora","AME","mandy","XSEmu","xbox-emulator","XValkyrie","TuxBox","Scarlight","OpenEra","ProjectReCity","Xbgtasix","nativ64","xbox-gdk-android","AnyPS5"]},
 ];
-const SPECS = ["GTA6-Asset-Info","0x52504639","rpf9-research","leonidaforge/research","rage-tools-vi","rage9-re","gta6-namehash","gta6-hash-database","gta-vi-data-dumps","OpenVI-CE Strings"];
-const MODS = ["scripthook-vi","vicehook","gta6-native-db","VIper","Kerosene","gta6master"];
+const SPECS = ["GTA6-Asset-Info","0x52504639","rpf9-research","leonidaforge/research","rage-tools-vi","rage9-re","gta-6-decompile","gta6-namehash","gta6-hash-database","gta-vi-data-dumps","OpenVI-CE Strings"];
+const MODS = ["scripthook-vi","VISE","vicehook","gta6-native-db","VIper","bbc-mods","Kerosene","gta6master","ML6"];
 // Dusk sky at the left to the horizon at the right; the last two bands are light enough for dark text.
 const BANDS = ["#1b1a45","#3b2466","#6c2a78","#a92f72","#d8475a","#f0783c","#f7ab47"];
 

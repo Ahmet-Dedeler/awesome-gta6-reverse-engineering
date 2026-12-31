@@ -330,6 +330,7 @@ PS5 payloads, save tools, viewers, trackers and launchers built around GTA VI an
 - [gta-vi-ps5-patches](https://github.com/Eizovoid/gta-vi-ps5-patches) (no license file yet) and [ps-patch-miami-complete-edition](https://github.com/deFIATer/ps-patch-miami-complete-edition) (no license file yet): community patches repackaged as XML for PS Patch System.
 - [FruitBasket](https://github.com/hadobedo/FruitBasket) (`C / GPL-3.0`): app store and C SDK for the in-game iFruit phone.
 - [gta6-phone-menu](https://github.com/gabeparra/gta6-phone-menu) (`C / MIT`): puts a Cheats entry in the phone's own menu.
+- [VI-Radio](https://github.com/DrJPEG/vi-radio) (`C / GPL-3.0`): lightweight custom radio adds local playlists to the radio wheel, focused on compatibility with other mods.
 - [GTA6-FM](https://github.com/mastersword64/GTA6-FM) (`C` · no license file yet): internet radio and local music as a station on the radio wheel.
 - [ML6](https://github.com/ClumsyPandal1/ML6) (custom license): `ptrace`-free modding framework with hot-reloadable plugins inside the game's own settings menu.
 - [ps5-gta6-rawaim](https://github.com/soldsawn/ps5-gta6-rawaim) (`C` · no license file yet): raw mouse, keyboard and gyro aim, with documented camera internals.

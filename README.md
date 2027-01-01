@@ -384,6 +384,7 @@ PS5 payloads, save tools, viewers, trackers and launchers built around GTA VI an
 - [Ignition](https://github.com/femurfracture/Ignition) (`C# / MIT`, Windows): matches packages to your card and has a one-click `VISE` mod browser.
 - [Classy](https://github.com/Keel62155/Classy) (`C#, Rust / GPL-3.0`, Windows): graphics presets, overlays and `VISE` launch options.
 - [VIctory-Launcher](https://github.com/DismalWraps/VIctory-Launcher) (`PowerShell / GPL-3.0`, Windows): dependency-free fork builder and benchmarker.
+- [Americas United](https://github.com/americas-united/americas-united) (`C#, C++ / GPL-3.0`, Windows): derived from Americas Launcher. Installs `Vodka Continued`, `Darner`, `Suspect` and `Shiraz`, with a trainer and 3D map that act on the running game, save backups and a 100% guide. First release, 0.1.0.
 
 ---
 

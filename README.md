@@ -360,6 +360,8 @@ PS5 payloads, save tools, viewers, trackers and launchers built around GTA VI an
 **Visualizers & media:**
 - [leonida-unfolded](https://github.com/firtoz/leonida-unfolded) (`TypeScript / GPL-3.0`): read-only browser viewer for exploring Leonida on foot or in flight from your own game folder, plus a sample island that needs no game files.
 - [Leonida Atlas](https://github.com/lmdatech/gta6-leonida-atlas) (`TypeScript / AGPL-3.0`): local-first community map with 5,862 searchable places.
+- [XEL Props](https://xel-props.37-27-148-191.sslip.io/) (site only, no source): searchable catalogue of 42,399 props, vehicle parts and animals with their name, 64-bit model hash and real size, almost all viewable in 3D with a rust and dirt slider. In English and French. Most entries come from the game files and have not been spawned in game yet; each one says so.
+- [XEL Animations](https://xel-anims.37-27-148-191.sslip.io/) (site only, no source): search across 432,871 animation clips, 92% with a 3D preview in the browser, and copy the dictionary and clip names.
 - [weather-study](https://github.com/Ahmet-Dedeler/weather-study) (`TypeScript / MIT`): WebGL2 weather engine with volumetric clouds, ocean reflections, lightning and 4K capture.
 - [bink-player-mac](https://github.com/Ahmet-Dedeler/bink-player-mac) (`Objective-C / MIT`): native macOS Bink 2 player, plus a script that converts `.bk2` to MP4 with librempeg's open-source decoder ([librempeg#217](https://github.com/librempeg/librempeg/pull/217), [librempeg#218](https://github.com/librempeg/librempeg/pull/218)).
 
